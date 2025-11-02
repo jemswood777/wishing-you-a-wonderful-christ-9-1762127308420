@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishing you a wonderful Christmas!</title>
+    <meta name="description" content="Wishing you a wonderful Christmas! - Get FULL Recipe">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #ff751f 0%, #ff6200ff 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 25px;
+            padding: 50px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+            text-align: center;
+            max-width: 700px;
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+            animation: slideUp 0.6s ease-out;
+        }
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #ff751f 0%, #ff6200ff);
+        }
+        .header {
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        .blog-logo {
+            width: 120px;
+            height: auto;
+            max-height: 80px;
+            margin: 0 auto 20px;
+            display: block;
+            object-fit: contain;
+        }
+        .site-title {
+            font-size: 3em;
+            color: #333;
+            margin: 0;
+            font-weight: 700;
+        }
+        .image-container {
+            margin-bottom: 40px;
+        }
+        .main-image {
+            max-width: 100%;
+            max-height: 450px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            cursor: pointer;
+            transition: all 0.4s ease;
+            object-fit: cover;
+        }
+        .main-image:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        .button-container {
+            margin-top: 40px;
+        }
+        .action-button {
+            display: inline-block;
+            padding: 20px 50px;
+            font-size: 22px;
+            font-weight: bold;
+            background: linear-gradient(135deg, #ff751f 0%, #ff6200ff 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 35px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .action-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+            .blog-logo {
+                width: 80px;
+                max-height: 60px;
+            }
+            .site-title {
+                font-size: 2em;
+            }
+            .action-button {
+                padding: 15px 30px;
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            
+            <h1 class="site-title">Wishing you a wonderful Christmas!</h1>
+        </div>
+        <div class="image-container">
+            <a href="https://savortherecipes.com/creamy-scalloped-potatoes-recipe-the-ultimate-comfort-side-dish/" target="_blank" rel="noopener">
+                <img src="https://raw.githubusercontent.com/jemswood777/image-hosting/main/images/1762127094399_9.png" alt="Wishing you a wonderful Christmas! - Image 9" class="main-image">
+            </a>
+        </div>
+        <div class="button-container">
+            <a href="https://savortherecipes.com/creamy-scalloped-potatoes-recipe-the-ultimate-comfort-side-dish/" target="_blank" rel="noopener" class="action-button">
+                Get FULL Recipe
+            </a>
+        </div>
+    </div>
+</body>
+</html>
